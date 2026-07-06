@@ -2,7 +2,7 @@
   "Major": [
     {
       "name": "The Fool",
-      "image": "https://i.ibb.co/twhcf3fQ/00-The-Fool.jpg",
+      "image": "https://i.ibb.co/XrHp32Xx/00-The-Fool.jpg",
       "represents": {
         "planet": "Uranus",
         "zodiac": "",
@@ -21,7 +21,7 @@
     },
     {
       "name": "The Magician",
-      "image": "https://i.ibb.co/1t5R4cnY/01-The-Magician.jpg",
+      "image": "https://i.ibb.co/ccxCTvHq/01-The-Magician.jpg",
       "represents": {
         "planet": "Mercury",
         "zodiac": "",
@@ -40,7 +40,7 @@
     },
     {
       "name": "The High Priestess",
-      "image": "https://i.ibb.co/7NV50LBh/02-The-High-Priestess.jpg",
+      "image": "https://i.ibb.co/JRz375xZ/02-The-High-Priestess.jpg",
       "represents": {
         "planet": "Moon",
         "zodiac": "",
@@ -59,7 +59,7 @@
     },
     {
       "name": "The Empress",
-      "image": "https://i.ibb.co/V0wZBmmZ/03-The-Empress.jpg",
+      "image": "https://i.ibb.co/93bmBHHb/03-The-Empress.jpg",
       "represents": {
         "planet": "Venus",
         "zodiac": "",
@@ -78,7 +78,7 @@
     },
     {
       "name": "The Emperor",
-      "image": "https://i.ibb.co/7dkdvQ82/04-The-Emperor.jpg",
+      "image": "https://i.ibb.co/4ZwLvRDX/04-The-Emperor.jpg",
       "represents": {
         "planet": "",
         "zodiac": "Aries",
@@ -97,7 +97,7 @@
     },
     {
       "name": "The Hierophant",
-      "image": "https://i.ibb.co/6cKxPXsP/05-The-Hierophant.jpg",
+      "image": "https://i.ibb.co/JFQS17nN/05-The-Hierophant.jpg",
       "represents": {
         "planet": "",
         "zodiac": "Taurus",
@@ -116,7 +116,7 @@
     },
     {
       "name": "The Lovers",
-      "image": "https://i.ibb.co/JWbrKfzg/06-The-Lovers.jpg",
+      "image": "https://i.ibb.co/4ZpTxyJv/06-The-Lovers.jpg",
       "represents": {
         "planet": "",
         "zodiac": "Gemini",
@@ -135,7 +135,7 @@
     },
     {
       "name": "The Chariot",
-      "image": "https://i.ibb.co/2JsXzff/07-The-Chariot.jpg",
+      "image": "https://i.ibb.co/4ZTF3MCh/07-The-Chariot.jpg",
       "represents": {
         "planet": "",
         "zodiac": "Cancer",
@@ -154,7 +154,7 @@
     },
     {
       "name": "Strength",
-      "image": "https://i.ibb.co/tw3QfP2Y/08-Strength.jpg",
+      "image": "https://i.ibb.co/svX5D0sx/08-Strength.jpg",
       "represents": {
         "planet": "",
         "zodiac": "Leo",
@@ -173,7 +173,7 @@
     },
     {
       "name": "The Hermit",
-      "image": "https://i.ibb.co/rG5703rB/09-The-Hermit.jpg",
+      "image": "https://i.ibb.co/BH2p7KYD/09-The-Hermit.jpg",
       "represents": {
         "planet": "",
         "zodiac": "Virgo",
@@ -192,7 +192,7 @@
     },
     {
       "name": "Wheel of Fortune",
-      "image": "https://i.ibb.co/fd9cgSY5/10-Wheel-Of-Fortune.jpg",
+      "image": "https://i.ibb.co/YB9GDK69/10-Wheel-Of-Fortune.jpg",
       "represents": {
         "planet": "Jupiter",
         "zodiac": "",
@@ -211,7 +211,7 @@
     },
     {
       "name": "Justice",
-      "image": "https://i.ibb.co/4Zm9mbBT/11-Justice.jpg",
+      "image": "https://i.ibb.co/7Nn0nqL7/11-Justice.jpg",
       "represents": {
         "planet": "",
         "zodiac": "Libra",
@@ -230,7 +230,7 @@
     },
     {
       "name": "The Hanged Man",
-      "image": "https://i.ibb.co/ycGXYJX5/12-The-Hanged-Man.jpg",
+      "image": "https://i.ibb.co/nqCV6CQr/12-The-Hanged-Man.jpg",
       "represents": {
         "planet": "Neptune",
         "zodiac": "",
@@ -249,7 +249,7 @@
     },
     {
       "name": "Death",
-      "image": "https://i.ibb.co/w2b6cFW/13-Death.jpg",
+      "image": "https://i.ibb.co/Mk6yXwVv/13-Death.jpg",
       "represents": {
         "planet": "",
         "zodiac": "Scorpio",
@@ -268,7 +268,7 @@
     },
     {
       "name": "Temperance",
-      "image": "https://i.ibb.co/LdL0x4FY/14-Temperance.jpg",
+      "image": "https://i.ibb.co/rG6hgdwC/14-Temperance.jpg",
       "represents": {
         "planet": "",
         "zodiac": "Sagittarius",
@@ -287,7 +287,7 @@
     },
     {
       "name": "The Devil",
-      "image": "https://i.ibb.co/Y4zvnq9f/15-The-Devil.jpg",
+      "image": "https://i.ibb.co/8nBVgH4b/15-The-Devil.jpg",
       "represents": {
         "planet": "",
         "zodiac": "Capricorn",
@@ -306,7 +306,7 @@
     },
     {
       "name": "The Tower",
-      "image": "https://i.ibb.co/b5PwtdZS/16-The-Tower.jpg",
+      "image": "https://i.ibb.co/hNMzPkQ/16-The-Tower.jpg",
       "represents": {
         "planet": "Mars",
         "zodiac": "",
@@ -325,7 +325,7 @@
     },
     {
       "name": "The Star",
-      "image": "https://i.ibb.co/zTq1J6f0/17-The-Star.jpg",
+      "image": "https://i.ibb.co/MxbMHZcD/17-The-Star.jpg",
       "represents": {
         "planet": "",
         "zodiac": "Aquarius",
@@ -344,7 +344,7 @@
     },
     {
       "name": "The Moon",
-      "image": "https://i.ibb.co/HpPrvTHp/18-The-Moon.jpg",
+      "image": "https://i.ibb.co/NdmXJ4ZV/18-The-Moon.jpg",
       "represents": {
         "planet": "",
         "zodiac": "Pisces",
@@ -363,7 +363,7 @@
     },
     {
       "name": "The Sun",
-      "image": "https://i.ibb.co/9HPwckFs/19-The-Sun.jpg",
+      "image": "https://i.ibb.co/Hprg884v/19-The-Sun.jpg",
       "represents": {
         "planet": "Sun",
         "zodiac": "",
@@ -382,7 +382,7 @@
     },
     {
       "name": "Judgement",
-      "image": "https://i.ibb.co/R4J8G8mq/20-Judgement.jpg",
+      "image": "https://i.ibb.co/yBZkRpYj/20-Judgement.jpg",
       "represents": {
         "planet": "Pluto",
         "zodiac": "",
@@ -401,7 +401,7 @@
     },
     {
       "name": "The World",
-      "image": "https://i.ibb.co/7NYhvqx2/21-The-World.jpg",
+      "image": "https://i.ibb.co/Tx6hSRHv/21-The-World.jpg",
       "represents": {
         "planet": "Saturn",
         "zodiac": "",
@@ -422,7 +422,7 @@
   "Minor": [
     {
       "name": "Ace of Swords",
-      "image": "https://i.ibb.co/LXMqZnTH/Swords01.jpg",
+      "image": "https://i.ibb.co/356yZCw8/Swords01.jpg",
       "represents": {
         "planet": "",
         "zodiac": "",
@@ -441,7 +441,7 @@
     },
     {
       "name": "Two of Swords",
-      "image": "https://i.ibb.co/yntVcHRf/Swords02.jpg",
+      "image": "https://i.ibb.co/cK3vL7gY/Swords02.jpg",
       "represents": {
         "planet": "Moon",
         "zodiac": "Libra",
@@ -460,7 +460,7 @@
     },
     {
       "name": "Three of Swords",
-      "image": "https://i.ibb.co/yFCcWTW0/Swords03.jpg",
+      "image": "https://i.ibb.co/k26cJtWV/Swords03.jpg",
       "represents": {
         "planet": "Saturn",
         "zodiac": "Libra",
@@ -479,7 +479,7 @@
     },
     {
       "name": "Four of Swords",
-      "image": "https://i.ibb.co/ZpkrPYYN/Swords04.jpg",
+      "image": "https://i.ibb.co/tpNNNvLQ/Swords04.jpg",
       "represents": {
         "planet": "Jupiter",
         "zodiac": "Libra",
@@ -498,7 +498,7 @@
     },
     {
       "name": "Five of Swords",
-      "image": "https://i.ibb.co/HsgLQVw/Swords05.jpg",
+      "image": "https://i.ibb.co/bjYkRNM6/Swords05.jpg",
       "represents": {
         "planet": "Venus",
         "zodiac": "Aquarius",
@@ -517,7 +517,7 @@
     },
     {
       "name": "Six of Swords",
-      "image": "https://i.ibb.co/Rk7gK95r/Swords06.jpg",
+      "image": "https://i.ibb.co/JRnZSFn7/Swords06.jpg",
       "represents": {
         "planet": "Mercury",
         "zodiac": "Aquarius",
@@ -536,7 +536,7 @@
     },
     {
       "name": "Seven of Swords",
-      "image": "https://i.ibb.co/whGPKLxc/Swords07.jpg",
+      "image": "https://i.ibb.co/nM7qrMvY/Swords07.jpg",
       "represents": {
         "planet": "Moon",
         "zodiac": "Aquarius",
@@ -555,7 +555,7 @@
     },
     {
       "name": "Eight of Swords",
-      "image": "https://i.ibb.co/PZfLkYBf/Swords08.jpg",
+      "image": "https://i.ibb.co/tpnq1gRP/Swords08.jpg",
       "represents": {
         "planet": "Jupiter",
         "zodiac": "Gemini",
@@ -574,7 +574,7 @@
     },
     {
       "name": "Nine of Swords",
-      "image": "https://i.ibb.co/9kv0GML8/Swords09.jpg",
+      "image": "https://i.ibb.co/QFbYYNNH/Swords09.jpg",
       "represents": {
         "planet": "Mars",
         "zodiac": "Gemini",
@@ -593,7 +593,7 @@
     },
     {
       "name": "Ten of Swords",
-      "image": "https://i.ibb.co/spXcJQyC/Swords10.jpg",
+      "image": "https://i.ibb.co/q3WtnfG6/Swords10.jpg",
       "represents": {
         "planet": "Sun",
         "zodiac": "Gemini",
@@ -612,7 +612,7 @@
     },
     {
       "name": "Page of Swords",
-      "image": "https://i.ibb.co/XfXM9tJr/Swords11.jpg",
+      "image": "https://i.ibb.co/M5ZXFcqg/Swords11.jpg",
       "represents": {
         "planet": "",
         "zodiac": "Capricorn, Pisces",
@@ -631,7 +631,7 @@
     },
     {
       "name": "Knight of Swords",
-      "image": "https://i.ibb.co/Sws7b1sd/Swords12.jpg",
+      "image": "https://i.ibb.co/ymqBSW4V/Swords12.jpg",
       "represents": {
         "planet": "",
         "zodiac": "Gemini, Taurus",
@@ -650,7 +650,7 @@
     },
     {
       "name": "Queen of Swords",
-      "image": "https://i.ibb.co/s9gN35rQ/Swords13.jpg",
+      "image": "https://i.ibb.co/HpLyKR2b/Swords13.jpg",
       "represents": {
         "planet": "",
         "zodiac": "Libra, Virgo",
@@ -669,7 +669,7 @@
     },
     {
       "name": "King of Swords",
-      "image": "https://i.ibb.co/JF5Nkfx1/Swords14.jpg",
+      "image": "https://i.ibb.co/Y4bBzbR1/Swords14.jpg",
       "represents": {
         "planet": "",
         "zodiac": "Aquarius, Capricorn",
@@ -688,7 +688,7 @@
     },
     {
       "name": "Ace of Cups",
-      "image": "https://i.ibb.co/YF4fxgT9/Cups01.jpg",
+      "image": "https://i.ibb.co/WpcVMZrC/Cups01.jpg",
       "represents": {
         "planet": "",
         "zodiac": "",
@@ -707,7 +707,7 @@
     },
     {
       "name": "Two of Cups",
-      "image": "https://i.ibb.co/hFp0YtYy/Cups02.jpg",
+      "image": "https://i.ibb.co/PJ7CzyQ/Cups02.jpg",
       "represents": {
         "planet": "Venus",
         "zodiac": "Cancer",
@@ -726,7 +726,7 @@
     },
     {
       "name": "Three of Cups",
-      "image": "https://i.ibb.co/rGdhMWH0/Cups03.jpg",
+      "image": "https://i.ibb.co/5gY7yR4C/Cups03.jpg",
       "represents": {
         "planet": "Mercury",
         "zodiac": "Cancer",
@@ -745,7 +745,7 @@
     },
     {
       "name": "Four of Cups",
-      "image": "https://i.ibb.co/7xv7J96D/Cups04.jpg",
+      "image": "https://i.ibb.co/n88mjcrx/Cups04.jpg",
       "represents": {
         "planet": "Moon",
         "zodiac": "Cancer",
@@ -764,7 +764,7 @@
     },
     {
       "name": "Five of Cups",
-      "image": "https://i.ibb.co/kgyrwcf7/Cups05.jpg",
+      "image": "https://i.ibb.co/wNq3S0Qn/Cups05.jpg",
       "represents": {
         "planet": "Mars",
         "zodiac": "Scorpio",
@@ -783,7 +783,7 @@
     },
     {
       "name": "Six of Cups",
-      "image": "https://i.ibb.co/HfZdzSJJ/Cups06.jpg",
+      "image": "https://i.ibb.co/jCNngmp/Cups06.jpg",
       "represents": {
         "planet": "Sun",
         "zodiac": "Scorpio",
@@ -802,7 +802,7 @@
     },
     {
       "name": "Seven of Cups",
-      "image": "https://i.ibb.co/JWMsdczs/Cups07.jpg",
+      "image": "https://i.ibb.co/jZRYy2JB/Cups07.jpg",
       "represents": {
         "planet": "Venus",
         "zodiac": "Scorpio",
@@ -821,7 +821,7 @@
     },
     {
       "name": "Eight of Cups",
-      "image": "https://i.ibb.co/TQ1V2Ft/Cups08.jpg",
+      "image": "https://i.ibb.co/r2d4QkjX/Cups08.jpg",
       "represents": {
         "planet": "Saturn",
         "zodiac": "Pisces",
@@ -840,7 +840,7 @@
     },
     {
       "name": "Nine of Cups",
-      "image": "https://i.ibb.co/W4MsFppB/Cups09.jpg",
+      "image": "https://i.ibb.co/twrYCV8Y/Cups09.jpg",
       "represents": {
         "planet": "Jupiter",
         "zodiac": "Pisces",
@@ -859,7 +859,7 @@
     },
     {
       "name": "Ten of Cups",
-      "image": "https://i.ibb.co/FRtT5DW/Cups10.jpg",
+      "image": "https://i.ibb.co/601B2fHx/Cups10.jpg",
       "represents": {
         "planet": "Mars",
         "zodiac": "Pisces",
@@ -878,7 +878,7 @@
     },
     {
       "name": "Page of Cups",
-      "image": "https://i.ibb.co/DH7j3TB2/Cups11.jpg",
+      "image": "https://i.ibb.co/wrLV2wnc/Cups11.jpg",
       "represents": {
         "planet": "",
         "zodiac": "Libra, Sagittarius",
@@ -897,7 +897,7 @@
     },
     {
       "name": "Knight of Cups",
-      "image": "https://i.ibb.co/Vc8QRTx4/Cups12.jpg",
+      "image": "https://i.ibb.co/ynmj4v97/Cups12.jpg",
       "represents": {
         "planet": "",
         "zodiac": "Pisces, Aquarius",
@@ -916,7 +916,7 @@
     },
     {
       "name": "Queen of Cups",
-      "image": "https://i.ibb.co/WN6pHSh7/Cups13.jpg",
+      "image": "https://i.ibb.co/Cpdd7BM2/Cups13.jpg",
       "represents": {
         "planet": "",
         "zodiac": "Cancer, Gemini",
@@ -935,7 +935,7 @@
     },
     {
       "name": "King of Cups",
-      "image": "https://i.ibb.co/6R3xnfX9/Cups14.jpg",
+      "image": "https://i.ibb.co/Z6r6tXPM/Cups14.jpg",
       "represents": {
         "planet": "",
         "zodiac": "Scorpio, Libra",
@@ -954,7 +954,7 @@
     },
     {
       "name": "Ace of Wands",
-      "image": "https://i.ibb.co/Jw9NQgYD/Wands01.jpg",
+      "image": "https://i.ibb.co/tw2yBQgw/Wands01.jpg",
       "represents": {
         "planet": "",
         "zodiac": "",
@@ -973,7 +973,7 @@
     },
     {
       "name": "Two of Wands",
-      "image": "https://i.ibb.co/tTRbrJ4m/Wands02.jpg",
+      "image": "https://i.ibb.co/tMcgmXbG/Wands02.jpg",
       "represents": {
         "planet": "Mars",
         "zodiac": "Aries",
@@ -992,7 +992,7 @@
     },
     {
       "name": "Three of Wands",
-      "image": "https://i.ibb.co/nMnMXPkz/Wands03.jpg",
+      "image": "https://i.ibb.co/Mkd4qyNy/Wands03.jpg",
       "represents": {
         "planet": "Sun",
         "zodiac": "Aries",
@@ -1011,7 +1011,7 @@
     },
     {
       "name": "Four of Wands",
-      "image": "https://i.ibb.co/W4p9qRTD/Wands04.jpg",
+      "image": "https://i.ibb.co/mC9VgFP3/Wands04.jpg",
       "represents": {
         "planet": "Venus",
         "zodiac": "Aries",
@@ -1030,7 +1030,7 @@
     },
     {
       "name": "Five of Wands",
-      "image": "https://i.ibb.co/LDTXpcT7/Wands05.jpg",
+      "image": "https://i.ibb.co/BHrgwQgx/Wands05.jpg",
       "represents": {
         "planet": "Saturn",
         "zodiac": "Leo",
@@ -1049,7 +1049,7 @@
     },
     {
       "name": "Six of Wands",
-      "image": "https://i.ibb.co/cX1N6cSc/Wands06.jpg",
+      "image": "https://i.ibb.co/KjGw2ZLv/Wands06.jpg",
       "represents": {
         "planet": "Jupiter",
         "zodiac": "Leo",
@@ -1068,7 +1068,7 @@
     },
     {
       "name": "Seven of Wands",
-      "image": "https://i.ibb.co/KcF9zgYn/Wands07.jpg",
+      "image": "https://i.ibb.co/DPnkY6Zb/Wands07.jpg",
       "represents": {
         "planet": "Mars",
         "zodiac": "Leo",
@@ -1087,7 +1087,7 @@
     },
     {
       "name": "Eight of Wands",
-      "image": "https://i.ibb.co/Nd1Wdv40/Wands08.jpg",
+      "image": "https://i.ibb.co/h348Gdb/Wands08.jpg",
       "represents": {
         "planet": "Mercury",
         "zodiac": "Sagittarius",
@@ -1106,7 +1106,7 @@
     },
     {
       "name": "Nine of Wands",
-      "image": "https://i.ibb.co/RpbgCZRd/Wands09.jpg",
+      "image": "https://i.ibb.co/WNhxZz2L/Wands09.jpg",
       "represents": {
         "planet": "Moon",
         "zodiac": "Sagittarius",
@@ -1125,7 +1125,7 @@
     },
     {
       "name": "Ten of Wands",
-      "image": "https://i.ibb.co/WN6nLxdp/Wands10.jpg",
+      "image": "https://i.ibb.co/yFPBJv9Q/Wands10.jpg",
       "represents": {
         "planet": "Saturn",
         "zodiac": "Sagittarius",
@@ -1144,7 +1144,7 @@
     },
     {
       "name": "Page of Wands",
-      "image": "https://i.ibb.co/zhCcgR2c/Wands11.jpg",
+      "image": "https://i.ibb.co/LXq0QQ3Z/Wands11.jpg",
       "represents": {
         "planet": "",
         "zodiac": "Cancer, Virgo",
@@ -1163,7 +1163,7 @@
     },
     {
       "name": "Knight of Wands",
-      "image": "https://i.ibb.co/8DNqY9HL/Wands12.jpg",
+      "image": "https://i.ibb.co/WNWB8TJP/Wands12.jpg",
       "represents": {
         "planet": "",
         "zodiac": "Sagittarius, Scorpio",
@@ -1182,7 +1182,7 @@
     },
     {
       "name": "Queen of Wands",
-      "image": "https://i.ibb.co/GQCN50PD/Wands13.jpg",
+      "image": "https://i.ibb.co/Fk1QrKC8/Wands13.jpg",
       "represents": {
         "planet": "",
         "zodiac": "Aries, Pisces",
@@ -1201,7 +1201,7 @@
     },
     {
       "name": "King of Wands",
-      "image": "https://i.ibb.co/qYTyGTnL/Wands14.jpg",
+      "image": "https://i.ibb.co/V0sZ9Ms4/Wands14.jpg",
       "represents": {
         "planet": "",
         "zodiac": "Leo, Cancer",
@@ -1220,7 +1220,7 @@
     },
     {
       "name": "Ace of Pentacles",
-      "image": "https://i.ibb.co/n8b9mkMX/Pentacles01.jpg",
+      "image": "https://i.ibb.co/hxDBMw5R/Pentacles01.jpg",
       "represents": {
         "planet": "",
         "zodiac": "",
@@ -1239,7 +1239,7 @@
     },
     {
       "name": "Two of Pentacles",
-      "image": "https://i.ibb.co/MkPNq54P/Pentacles02.jpg",
+      "image": "https://i.ibb.co/KjXYtVbs/Pentacles02.jpg",
       "represents": {
         "planet": "Jupiter",
         "zodiac": "Capricorn",
@@ -1258,7 +1258,7 @@
     },
     {
       "name": "Three of Pentacles",
-      "image": "https://i.ibb.co/LBbcNY2/Pentacles03.jpg",
+      "image": "https://i.ibb.co/zh59fSr1/Pentacles03.jpg",
       "represents": {
         "planet": "Mars",
         "zodiac": "Capricorn",
@@ -1277,7 +1277,7 @@
     },
     {
       "name": "Four of Pentacles",
-      "image": "https://i.ibb.co/cS5yd3cd/Pentacles04.jpg",
+      "image": "https://i.ibb.co/zWsM0yXw/Pentacles04.jpg",
       "represents": {
         "planet": "Sun",
         "zodiac": "Capricorn",
@@ -1296,7 +1296,7 @@
     },
     {
       "name": "Five of Pentacles",
-      "image": "https://i.ibb.co/4ZQwBn4P/Pentacles05.jpg",
+      "image": "https://i.ibb.co/fdW3tdHr/Pentacles05.jpg",
       "represents": {
         "planet": "Mercury",
         "zodiac": "Taurus",
@@ -1315,7 +1315,7 @@
     },
     {
       "name": "Six of Pentacles",
-      "image": "https://i.ibb.co/TBy5YZ7R/Pentacles06.jpg",
+      "image": "https://i.ibb.co/5WzGPdvR/Pentacles06.jpg",
       "represents": {
         "planet": "Moon",
         "zodiac": "Taurus",
@@ -1334,7 +1334,7 @@
     },
     {
       "name": "Seven of Pentacles",
-      "image": "https://i.ibb.co/whFtQjns/Pentacles07.jpg",
+      "image": "https://i.ibb.co/hJxwmjP3/Pentacles07.jpg",
       "represents": {
         "planet": "Saturn",
         "zodiac": "Taurus",
@@ -1353,7 +1353,7 @@
     },
     {
       "name": "Eight of Pentacles",
-      "image": "https://i.ibb.co/pBKp6PCD/Pentacles08.jpg",
+      "image": "https://i.ibb.co/WhQ8ZZF/Pentacles08.jpg",
       "represents": {
         "planet": "Sun",
         "zodiac": "Virgo",
@@ -1372,7 +1372,7 @@
     },
     {
       "name": "Nine of Pentacles",
-      "image": "https://i.ibb.co/b5FLy9hh/Pentacles09.jpg",
+      "image": "https://i.ibb.co/hFBj5Lf9/Pentacles09.jpg",
       "represents": {
         "planet": "Venus",
         "zodiac": "Virgo",
@@ -1391,7 +1391,7 @@
     },
     {
       "name": "Ten of Pentacles",
-      "image": "https://i.ibb.co/dJHBbRfj/Pentacles10.jpg",
+      "image": "https://i.ibb.co/6cyF8pT6/Pentacles10.jpg",
       "represents": {
         "planet": "Mercury",
         "zodiac": "Virgo",
@@ -1410,7 +1410,7 @@
     },
     {
       "name": "Page of Pentacles",
-      "image": "https://i.ibb.co/KxcDFw4H/Pentacles11.jpg",
+      "image": "https://i.ibb.co/zWxtwh4V/Pentacles11.jpg",
       "represents": {
         "planet": "",
         "zodiac": "Aries, Gemini",
@@ -1429,7 +1429,7 @@
     },
     {
       "name": "Knight of Pentacles",
-      "image": "https://i.ibb.co/cK3ZJmHK/Pentacles12.jpg",
+      "image": "https://i.ibb.co/G4SjXYGN/Pentacles12.jpg",
       "represents": {
         "planet": "",
         "zodiac": "Virgo, Leo",
@@ -1448,7 +1448,7 @@
     },
     {
       "name": "Queen of Pentacles",
-      "image": "https://i.ibb.co/BVWxzk7p/Pentacles13.jpg",
+      "image": "https://i.ibb.co/PstkZ712/Pentacles13.jpg",
       "represents": {
         "planet": "",
         "zodiac": "Capricorn, Sagittarius",
@@ -1467,7 +1467,7 @@
     },
     {
       "name": "King of Pentacles",
-      "image": "https://i.ibb.co/Jj2SqtRc/Pentacles14.jpg",
+      "image": "https://i.ibb.co/rP2BNCG/Pentacles14.jpg",
       "represents": {
         "planet": "",
         "zodiac": "Taurus, Aries",
